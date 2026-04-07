@@ -12,8 +12,7 @@ This is a deep learning-based web application that detects face masks in real-ti
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com
-   cd face-mask-detector
+   git clone https://github.com/MujahidHussain-2005/Face-Mask-Detector.git
 
 2. **Clone the Repository**
    ```bash
